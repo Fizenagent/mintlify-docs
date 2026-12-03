@@ -166,8 +166,7 @@
                       "help-center/fizen-app/fipoint/fipoint",
                       "help-center/fizen-app/fipoint/earn",
                       "help-center/fizen-app/fipoint/redeem",
-                      "help-center/fizen-app/fipoint/send-and-swap",
-                      "help-center/fizen-app/fipoint/saving"
+                      "help-center/fizen-app/fipoint/send-and-swap"
                     ]
                   },
                   {
@@ -199,7 +198,6 @@
                       "help-center/fizen-app/faq/how-to-add-a-token",
                       "help-center/fizen-app/faq/how-to-book-a-hotel",
                       "help-center/fizen-app/faq/purchase-and-activate-an-esim",
-                      "help-center/fizen-app/faq/saving-in-fizen",
                       "help-center/fizen-app/faq/p2p-crypto-less-than-greater-than-fiat",
                       "help-center/fizen-app/faq/buy-a-giftcard",
                       "help-center/fizen-app/faq/top-up-phone",
@@ -401,6 +399,14 @@
     ]
   },
   "redirects": [
+    {
+      "source": "/help-center/fizen-app/faq/saving-in-fizen",
+      "destination": "/help-center/fizen-app/fipoint/fipoint"
+    },
+    {
+      "source": "/help-center/fizen-app/fipoint/saving",
+      "destination": "/help-center/fizen-app/fipoint/fipoint"
+    },
     {
       "source": "/help-center/fizen-app/faq/how-to-use-qr-pay",
       "destination": "/help-center/fizen-qr-pay/getting-started"
