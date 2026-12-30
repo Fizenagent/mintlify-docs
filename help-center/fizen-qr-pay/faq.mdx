@@ -1,21 +1,52 @@
 ---
 title: "QR Pay FAQ"
-description: "Quick answers about QR Pay: who can use it, funding, KYC, limits, fees and what happens with the wrong network."
+description: "Answers about QR Pay: countries, funding, exchange rates, fees, limits, refunds, failed payments and safety."
 ---
+
+## Where it works and who can use it
 
 <AccordionGroup>
   <Accordion title="Who can use QR Pay?">
-    In Vietnam and the Philippines, QR Pay is for visitors and foreigners. It is for cross border use, so residents cannot use it to pay at home, though they can use it when they travel elsewhere. In Latin America, where QR Pay is coming next, it will be open to everyone including residents.
+    In Vietnam and the Philippines, QR Pay is for visitors and foreigners. It is for cross border use, so residents cannot use it to pay at home, though they can use it when they travel elsewhere. In Peru, QR Pay is open to residents and visitors.
+  </Accordion>
+  <Accordion title="Which QR codes can I pay?">
+    In Vietnam: VietQR bank codes, VNPay, MoMo and ZaloPay. In the Philippines: QR Ph. In Peru: Yape and Plin. In Vietnam the code must belong to a Vietnamese account holder.
   </Accordion>
   <Accordion title="What does the shop receive?">
-    Local currency, through a local payment partner: Vietnamese dong in Vietnam, pesos in the Philippines. The shop never receives or handles crypto.
+    Local currency, through a local payment partner: Vietnamese dong in Vietnam, pesos in the Philippines, soles in Peru. The shop never receives or handles crypto.
   </Accordion>
   <Accordion title="Is crypto legal to spend in Vietnam?">
     Crypto is not a legal means of payment in Vietnam, and shops there cannot accept it. With QR Pay the shop is paid in Vietnamese dong through a local payment partner. QR Pay is for visitors only. This is general information, not legal advice.
   </Accordion>
-  <Accordion title="Is my QR Pay balance a bank deposit?">
-    No. It is an obligation of Fizen, not a bank deposit, and it is not insured. Only top up what you plan to spend.
+  <Accordion title="Which countries does QR Pay work in?">
+    Vietnam, the Philippines and Peru.
+
+    | Country | QR codes | The shop receives |
+    |---|---|---|
+    | Vietnam | VietQR bank codes, VNPay, MoMo, ZaloPay | Vietnamese dong |
+    | Philippines | QR Ph | Philippine pesos |
+    | Peru | Yape and Plin | Peruvian soles |
+
+    The rules on who can pay differ by country. See [Getting Started](/help-center/fizen-qr-pay/getting-started).
   </Accordion>
+  <Accordion title="Can I use QR Pay in China, Thailand, Japan or South Korea?">
+    Not today. QR Pay works only in the countries listed in [Getting Started](/help-center/fizen-qr-pay/getting-started). Elsewhere, use a card, cash or a local payment app that accepts visitors.
+
+    In Thailand, some visitors can scan Thai QR codes with their own bank or wallet app from home. The [Bank of Thailand](https://www.bot.or.th/en/financial-innovation/digital-finance/digital-payment/cross-border-payment.html) lists the countries and apps. See also [Paying Abroad FAQ](/help-center/fizen-qr-pay/paying-abroad).
+  </Accordion>
+  <Accordion title="Can I pay a Yape or Plin code in Peru without a Peruvian bank account?">
+    Yes. Scan the shop's Yape or Plin code with QR Pay, and the shop receives soles. You don't need a Yape account. Opening Yape itself with a passport [requires a BCP debit card](https://www.yape.com.pe/preguntas-frecuentes/crear-tu-cuenta-yape/como-me-registro-a-yape-con-carne-de-extranjer%C3%ADa-o-pasaporte), according to Yape.
+
+    Carry some cash too, because many villages and markets still prefer it. See [how to pay in Peru as a tourist](https://blog.fizen.io/how-to-pay-in-peru-as-a-tourist-qr-usdt-2026/).
+  </Accordion>
+  <Accordion title="Do I need GCash to pay a QR Ph code in the Philippines?">
+    No. QR Pay can pay QR Ph codes, and the shop receives pesos. GCash is another option: it has an account for visiting foreigners called [GTourist](https://www.gcash.com/getting-started/gtourist), which you verify with your passport. Compare them in [GTourist explained](https://blog.fizen.io/gcash-gtourist-philippines-explained-2026/).
+  </Accordion>
+</AccordionGroup>
+
+## Funding and your balance
+
+<AccordionGroup>
   <Accordion title="How do I fund QR Pay?">
     With **USDT on Solana or BNB Chain**, moved from your Fizen wallet. See [Deposit into QR Pay](/help-center/fizen-qr-pay/deposit).
   </Accordion>
@@ -28,26 +59,77 @@ description: "Quick answers about QR Pay: who can use it, funding, KYC, limits, 
   <Accordion title="What happens if I send USDT on the wrong network?">
     USDT on another network, or another token, cannot be deposited into QR Pay. Use **Swap & Bridge** in the app to move it to Solana or BNB Chain, then deposit.
   </Accordion>
-  <Accordion title="Do I need KYC on every device?">
-    Yes. Verification applies per wallet and per device, so using QR Pay on a new phone means verifying again there. See [Identity Verification](/help-center/fizen-qr-pay/kyc).
+  <Accordion title="Is my QR Pay balance a bank deposit?">
+    No. It is an obligation of Fizen, not a bank deposit, and it is not insured. Only top up what you plan to spend.
   </Accordion>
   <Accordion title="How does QR Pay relate to my Fizen wallet?">
     Your Fizen wallet is self custody and you hold the keys. From it you deposit the USDT you plan to spend into QR Pay, and that balance is governed by the [Fizen QR Pay Terms](/fizen-qr-pay). Only move in what you plan to spend.
   </Accordion>
+  <Accordion title="Do I need KYC on every device?">
+    Yes. Verification applies per wallet and per device, so using QR Pay on a new phone means verifying again there. See [Identity Verification](/help-center/fizen-qr-pay/kyc).
+  </Accordion>
+  <Accordion title="Can I send my QR Pay balance to another user?">
+    Yes, to another QR Pay account using their phone number or QR Pay ID. See [Transfer Between QR Pay Accounts](/help-center/fizen-qr-pay/transfer).
+  </Accordion>
+  <Accordion title="What happens to the balance I don't spend?">
+    It stays in your QR Pay account for your next trip. Where the app offers **Withdraw**, you can also ask for it to be sent as USDT to a supported wallet address. The app shows any minimum and fee before you confirm. Details are in section 7 of the [QR Pay Terms](/fizen-qr-pay).
+
+    To keep it simple, move in only what you plan to spend.
+  </Accordion>
+  <Accordion title="Can I withdraw cash with QR Pay?">
+    No. QR Pay pays shops that show a supported QR code. It can't withdraw cash from an ATM. For cash, use a bank card. [Paying Abroad FAQ](/help-center/fizen-qr-pay/paying-abroad) covers how to keep ATM fees down.
+  </Accordion>
+  <Accordion title="Can I receive money by QR code with Fizen?">
+    Not from a bank transfer. QR Pay doesn't give you a local bank account or a bank QR code for people to pay into. Another QR Pay user can send you part of their balance with your phone number or QR Pay ID. See [Transfer Between QR Pay Accounts](/help-center/fizen-qr-pay/transfer).
+  </Accordion>
+</AccordionGroup>
+
+## Paying, fees and limits
+
+<AccordionGroup>
   <Accordion title="What are the limits?">
     US$800 per payment and US$1,000 per week per user. There is no limit on how many payments you make in a day.
   </Accordion>
   <Accordion title="Are there fees?">
     Any fee is shown before you confirm a payment. New users get US$10 in welcome fee vouchers (50 of US$0.20, valid 3 months, see [US$10 Welcome Fee Vouchers](/help-center/fizen-qr-pay/welcome-fee-vouchers)), and referrals earn fee vouchers worth up to US$50 in total. Each voucher takes up to US$0.20 off one payment.
   </Accordion>
-  <Accordion title="Which QR codes can I pay?">
-    In Vietnam: VietQR bank codes, VNPay, MoMo and ZaloPay. In the Philippines: QR Ph. In Vietnam the code must belong to a Vietnamese account holder.
+  <Accordion title="What exchange rate do I get?">
+    The app shows the local amount, the rate, any fee and the total before you confirm. That's the amount you agree to. The rate can include a spread, so it may differ from the one you see on a currency site. If the quote expires, you get a new one. See section 10 of the [QR Pay Terms](/fizen-qr-pay).
   </Accordion>
+  <Accordion title="Is QR Pay cheaper than an ATM or a card?">
+    It depends on your card and the amount, so compare the totals. With cash, add the ATM's fee, your bank's foreign fee and its exchange margin. With QR Pay, look at the total on the confirmation screen.
+
+    QR Pay has no ATM fee, and you don't end the trip with leftover cash. A card with no foreign fees can still be a good choice in shops that accept cards.
+  </Accordion>
+  <Accordion title="Do I still need cash if I use QR Pay?">
+    Yes, carry some. Taxis, small stalls, tips, temples and remote places may take only cash. You also need a charged phone and an internet connection to pay by QR.
+  </Accordion>
+  <Accordion title="Can I pay a hotel bill with QR Pay?">
+    Yes, if the hotel shows a supported QR code and the amount is within your [limits](/help-center/fizen-qr-pay/limits-and-fees): US\$800 per payment and US\$1,000 per week. For a larger bill, ask the hotel to split it or pay the rest by card.
+  </Accordion>
+</AccordionGroup>
+
+## When something goes wrong
+
+<AccordionGroup>
   <Accordion title="My payment failed. What now?">
     Work through [Why a Payment Fails](/help-center/fizen-qr-pay/why-a-payment-fails). If a payment is still processing, do not pay again, because you may pay twice.
   </Accordion>
-  <Accordion title="Can I send my QR Pay balance to another user?">
-    Yes, to another QR Pay account using their phone number or QR Pay ID. See [Transfer Between QR Pay Accounts](/help-center/fizen-qr-pay/transfer).
+  <Accordion title="The shop says the money hasn't arrived. What should I do?">
+    Don't pay again yet. Open the payment in the app and check its status.
+
+    - **Processing:** wait for the final status.
+    - **Failed:** the reserved amount goes back to your QR Pay balance after we confirm it. This may take a little time.
+    - **Completed:** show the receipt to the shop, then contact support in the live chat if they still can't find it.
+  </Accordion>
+  <Accordion title="I paid the wrong shop or the wrong amount. Can you reverse it?">
+    We can't pull back a completed payment. Ask the shop to refund you, and contact support so we can share the payment details. QR Pay doesn't work like a card chargeback, so check the shop's name and the amount before you swipe.
+  </Accordion>
+  <Accordion title="A shop agreed to refund me. How do I get the money?">
+    The shop sends the refund through its own payment channel first. Once we receive it and finish our checks, we normally credit your QR Pay balance. The amount can differ from what you paid because of the exchange rate or fees, and the timing depends on the shop and the payment network. See section 9 of the [QR Pay Terms](/fizen-qr-pay).
+  </Accordion>
+  <Accordion title="How do I know a shop's QR code is genuine?">
+    Read the name that appears after you scan. It should match the shop, or the owner's name in a small shop. If it doesn't, ask before you pay. Look out for a sticker placed on top of another code, and don't scan codes sent by strangers.
   </Accordion>
 </AccordionGroup>
 
